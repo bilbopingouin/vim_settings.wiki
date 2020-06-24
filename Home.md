@@ -7,3 +7,5 @@ However, I have a few tips/hints/summary of some vim commands, and I'll add them
 Again, it is intended to be for me, but might be useful for someone.
 
 The variopus categories can be found on the right side. However, if you don't know where to start, I'd recommend to have a look at the [Essentials](essentials).
+
+Those files have now moved to their own repository: [docs-vim](https://github.com/bilbopingouin/docs-vim).
